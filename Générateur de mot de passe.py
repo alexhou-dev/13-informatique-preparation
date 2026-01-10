@@ -1,3 +1,5 @@
+# Script de generation de mot de passe aleatoire
+
 import random
 import string
 
