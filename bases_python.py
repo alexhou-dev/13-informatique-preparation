@@ -1,3 +1,5 @@
+# Script interactif pour verifier si un utilisateur est majeur
+
 # Variables
 nom = "Erwan"
 age = 22
